@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+
+  <title>Valentine 💘</title>
+</head>
+<body>
+  <!-- INTRO SCREEN -->
+  <section id="intro" aria-label="Intro">
+    <div class="intro-card" id="openLetter" role="button" tabindex="0" aria-label="Open the letter">
+      <img class="intro-dog" src="assets/poodle_intro.gif" alt="Poodle with a bow" />
+    <div class="envelope-wrap">
+      <img class="intro-envelope" src="assets/envelope.png" alt="Envelope" />
+      <div class="env-from">From Zankar,</div>
+      <div class="env-to">To Riddhi <span class="env-heart">♡</span></div>
+    </div>
+
+      <div class="intro-text">
+        <div class="intro-title"><span class="heart">♡</span> Letter for you <span class="heart">♡</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LETTER SCREEN -->
+  <section id="letter" aria-label="Letter">
+    <div class="letter-window" id="letterWindow">
+      <img class="pixel" src="assets/pixel_sticker.gif" alt="Pixel sticker" />
+      <h1 id="letterTitle">Will you be my Valentine?</h1>
+
+      <img class="dog" id="dogImg" src="assets/dog_idle.gif" alt="Cute dog" />
+
+      <div class="buttons" id="btnRow">
+        <img class="btn yes-btn" id="yesBtn" src="assets/yes.png" alt="Yes" />
+        <img class="btn no-btn" id="noBtn" src="assets/no.png" alt="No" />
+      </div>
+
+      <p class="final-text" id="finalText" style="display:none;">
+        <strong>Valentine's Day Plan:</strong> You + Me & In and Out @8pm.  Dress: Dangerously cute 💘
+      </p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
